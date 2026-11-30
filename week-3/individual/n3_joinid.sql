@@ -1,0 +1,3 @@
+-- Week 3: SQL JOIN-id ja andmete analüüs
+-- Autor: Maarja
+-- Projekt: UrbanStyle
