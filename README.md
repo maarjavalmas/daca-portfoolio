@@ -90,7 +90,39 @@ See repositoorium sisaldab minu DACA õppeprojekte ja portfooliot.
 - [Grupitöö aruanne](https://github.com/maarjavalmas/daca-portfoolio/blob/main/week-2/week-2-group-work/role-d-cross-validation/week2_cross_validation_report.md).
 - [Ekraanipildid](https://github.com/maarjavalmas/daca-portfoolio/tree/main/week-2/week-2-group-work/role-d-cross-validation/screenshots).
 
-### Week 3: coming..
+### Week 3: SQL – JOIN-id ja andmete analüüs
+
+**Teemad ja tegevused:**
+
+- `INNER JOIN` ja `LEFT JOIN` kasutamine tabelite ühendamiseks
+- Kahe ja kolme tabeli ühendamine ühiste võtmete abil
+- `GROUP BY` ja koondfunktsioonide kasutamine andmete grupeerimiseks
+- `ORDER BY` ja `LIMIT` kasutamine tulemuste järjestamiseks ja piiramiseks
+- Klientide ostukäitumise, ostuta klientide ja müümata toodete analüüsimine
+- Müügitulemuste võrdlemine klientide, linnade ja tootekategooriate lõikes
+
+**Tulemused:**
+
+- Koostasin SQL-päringuid müügi-, kliendi- ja tooteandmete ühendamiseks
+- Tuvastasin 599 klienti kellel puudus müügikirje, ning 12 toodet mida polnud kunagi müüdud
+- Leidsin suurima müügituluga kliendi ja tema eelistatud tootekategooriad
+- Koostasin analüüsi põhjal turundussoovitused UrbanStyle'i ettevõttele
+
+**Failid ja materjalid:**
+
+*Iseseisev töö*
+
+- [Iseseisva töö kaust ja README](https://github.com/maarjavalmas/daca-portfoolio/tree/main/week-3/individual)
+- [SQL-päringud](https://github.com/maarjavalmas/daca-portfoolio/blob/main/week-3/individual/n3_joinid.sql)
+- [Ekraanipildid](https://github.com/maarjavalmas/daca-portfoolio/tree/main/week-3/individual/screenshots)
+
+*Grupitöö - Roll A: Müükide ja klientide ühendamine*
+
+- [Grupitöö kaust ja README](https://github.com/maarjavalmas/daca-portfoolio/tree/main/week-3/week3_roll_a_myyk_kliendid)
+- [SQL-päringud](https://github.com/maarjavalmas/daca-portfoolio/blob/main/week-3/week3_roll_a_myyk_kliendid/week3_roll_a_myyk_kliendid.sql)
+- [Ekraanipildid](https://github.com/maarjavalmas/daca-portfoolio/tree/main/week-3/week3_roll_a_myyk_kliendid/screenshots)
+
+### Week 4: Tulemas
 
 ## Oskused
 
