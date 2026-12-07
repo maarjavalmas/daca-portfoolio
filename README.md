@@ -122,7 +122,37 @@ See repositoorium sisaldab minu DACA õppeprojekte ja portfooliot.
 - [SQL-päringud](https://github.com/maarjavalmas/daca-portfoolio/blob/main/week-3/week3_roll_a_myyk_kliendid/week3_roll_a_myyk_kliendid.sql)
 - [Ekraanipildid](https://github.com/maarjavalmas/daca-portfoolio/tree/main/week-3/week3_roll_a_myyk_kliendid/screenshots)
 
-### Week 4: Tulemas
+### Week 4: SQL - Agregatsioon ja analüüs
+
+**Teemad ja tegevused:**
+
+- `GROUP BY`, `HAVING` ja agregaatfunktsioonide kasutamine andmete grupeerimiseks ja filtreerimiseks
+- `WHERE` ja `HAVING` kasutamine koos
+- CTE-de (`WITH`) ja Window Functions funktsioonide (`LAG()`, `ROW_NUMBER()`) kasutamine
+- Müügitulemuste, kliendisegmentide ja tootekategooriate analüüsimine
+
+**Tulemused:**
+
+- Analüüsisin müügitulemusi kuude, linnade ja nädalapäevade lõikes
+- Segmenteerisin 2551 klienti kolme gruppi: VIP (936), aktiivne (786) ja tavaline (829)
+- Leidsin iga tootekategooria kolm kõige rohkem müüdud toodet
+- Koostasin Kristile sünteesipäringu viie suurima müügikäibega linna võrdlemiseks
+
+**Failid ja materjalid:**
+
+*Iseseisev töö*
+- [Iseseisva töö kaust ja README](https://github.com/maarjavalmas/daca-portfoolio/tree/main/week-4/individual)
+- [SQL-päringud](https://github.com/maarjavalmas/daca-portfoolio/blob/main/week-4/individual/n4_koondamine.sql)
+- [Kristi raport](https://github.com/maarjavalmas/daca-portfoolio/blob/main/week-4/individual/n4_kristi_raport.md)
+- [Ekraanipildid](https://github.com/maarjavalmas/daca-portfoolio/tree/main/week-4/individual/screenshots)
+  
+*Grupitöö - Roll B: Kliendigruppide analüüs
+
+- [Grupitöö kaust ja README](https://github.com/maarjavalmas/daca-portfoolio/tree/main/week-4/week-4-group-work)
+- [SQL-päringud](https://github.com/maarjavalmas/daca-portfoolio/blob/main/week-4/week-4-group-work/week4_group_work.sql)
+- [Ekraanipildid](https://github.com/maarjavalmas/daca-portfoolio/tree/main/week-4/week-4-group-work/screenshots)
+
+### Week 5: Tulemas
 
 ## Oskused
 
