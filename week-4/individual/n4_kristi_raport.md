@@ -2,7 +2,7 @@
 
 ## 1. Millised 5 linna on tipus?
 
-Minu päringu tulemuste põhjal olid viis suurima kogukäibega linna Tallinn, Tartu, Pärnu, Narva ja Viljandi.
+Minu päringu tulemuste põhjal olid viis suurima kogukäibega linna Tallinn, Tartu, Pärnu, Narva ja Viljandi. (tulemus vajab kontrollimist) 
 
 1. Tallinn - 571649,39 eur
 2. Tartu - 292500,31 eur
