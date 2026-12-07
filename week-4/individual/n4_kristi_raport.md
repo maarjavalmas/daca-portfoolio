@@ -1,18 +1,16 @@
 # Kristi raport - TOP 5 linna
 
-## 1. Millised 5 linna on tipus?
+1. Millised 5 linna on tipus?
 
-Minu päringu tulemuste põhjal olid viis suurima kogukäibega linna Tallinn, Tartu, Pärnu, Narva ja Viljandi. (tulemus vajab kontrollimist) 
-
-1. Tallinn - 571649,39 eur
-2. Tartu - 292500,31 eur
-4. Pärnu - 226008,72 eur
-5. Narva - 67458,67 eur
-6. Viljandi - 60339,62 eur
+- Tallinn - 499652,62 eur
+- Tartu - 262593,48 eur
+- Pärnu - 196675,23 eur
+- Narva - 60026,30 eur
+- Viljandi - 51761,90 eur
 
 ## 2. Kui suur on erinevus esimese ja viienda koha vahel?
 
-Tallinna ja Viljandi kogukäibe erinevus oli 511309,77 eur
+Tallinna ja Viljandi kogukäibe erinevus oli 447890,72 eur (499652,62 - 51761,90)
 
 ## 3. Millist numbrit näitaksin Kristile esimesena ja miks?
 
