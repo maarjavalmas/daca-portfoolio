@@ -58,7 +58,7 @@ Laoseisu analüüs näitas, et 216 laokirjet vajavad täiendavat kontrolli. Soov
 
 ## Visualiseering
 
-![Roll C – Operations Dashboard](dashboard.png)
+![Roll C – Operations Dashboard](https://github.com/maarjavalmas/daca-portfoolio/blob/main/week-5/week-5-group-work/DASHBOARD_GROUP_WoRK.png)
 
 ## Kasutatud tööriistad ja meetodid
 
