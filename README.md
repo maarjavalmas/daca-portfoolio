@@ -152,13 +152,39 @@ See repositoorium sisaldab minu DACA õppeprojekte ja portfooliot.
 - [SQL-päringud](https://github.com/maarjavalmas/daca-portfoolio/blob/main/week-4/week-4-group-work/week4_group_work.sql)
 - [Ekraanipildid](https://github.com/maarjavalmas/daca-portfoolio/tree/main/week-4/week-4-group-work/screenshots)
 
-### Week 5: Tulemas
+### Week 5: Visualiseerimise disain
 
+**Teemad ja tegevused:**
+
+- Power BI kasutamine andmete visualiseerimiseks.
+- KPI kaartide ja erinevate diagrammide loomine.
+- Müügitulemuste võrdlemine ja analüüsimine.
+- Filtrite lisamine ja kasutamine dashboard'il.
+- Individuaalse ja grupi dashboard'i koostamine.
+
+**Tulemused:**
+
+- Koostasin individuaalse UrbanStyle'i investori dashboard'i kus näitasin müügitulu, käibe kasvu ja enim müüdud tooteid.
+- Käibe analüüsimisel selgus, et 2024. aastal kasvas müügitulu võrreldes 2023. aastaga 19,1%.
+- Grupitöös osalesin operatsioonide analüüsis (Roll C) kus uurisin müüki ja laoseise.
+- Leidsin, et 216 laokirjet olid madala laoseisuga.
+
+**Failid ja materjalid:**
+
+*Individuaalne töö – Investori müügiülevaade*
+
+- [Individuaalse töö kaust ja README](https://github.com/maarjavalmas/daca-portfoolio/tree/main/week-5/individual)
+- [Dashboard](https://github.com/maarjavalmas/daca-portfoolio/blob/main/week-5/individual/individual_dashboard.png)
+
+*Grupitöö – Roll C: Operatsioonide analüüs*
+
+- [Grupitöö kaust ja README](https://github.com/maarjavalmas/daca-portfoolio/tree/main/week-5/week-5-group-work)
+- [Operations Dashboard](https://github.com/maarjavalmas/daca-portfoolio/blob/main/week-5/week-5-group-work/DASHBOARD_GROUP_WoRK.png)
 ## Oskused
 
 - **SQL:** PostgreSQL, Supabase
-- **Python:** pandas, plotly (tulemas...)
-- **Visualiseerimine:** Power BI / Streamlit (tulemas...)
+- **Python:** pandas, plotly (õppimisel)
+- **Visualiseerimine:** Power BI
 - **Tööriistad:** Git, GitHub, VS Code
 
 ## Kontakt
